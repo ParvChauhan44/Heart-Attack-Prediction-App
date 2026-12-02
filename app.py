@@ -1,3 +1,5 @@
+#install all the packages before start the app streamlit joblib scikit-learn pandas numpy seaborn matplotlib
+
 import streamlit as st
 import pandas as pd 
 import joblib 
