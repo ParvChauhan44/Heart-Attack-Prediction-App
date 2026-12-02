@@ -1,2 +1,7 @@
-# install joblib
+streamlit
 joblib
+scikit-learn
+pandas
+numpy
+seaborn
+matplotlib
